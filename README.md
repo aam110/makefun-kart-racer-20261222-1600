@@ -1,8 +1,8 @@
 # Kart Racer
 
-![Make.fun Bounty](https://img.shields.io/badge/make.fun-bounty-brightgreen)
-![GitHub Repo](https://img.shields.io/badge/GitHub-aam110/makefun--kart--racer--20261222--1600-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-brightgreen)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/aam110/makefun-kart-racer-20261222-1600/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/aam110/makefun-kart-racer-20261222-1600/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
 
 ## How to play
 - Use **W/A/S/D** or **arrow keys** to steer.
